@@ -17,10 +17,10 @@ Think of it as a lightweight Postman built into Burp — with full variable supp
   - Variables are substituted automatically before sending requests.
 
 - 💾 **Cache Management**
-  - Each project/client can have its own **cache file** (`.json`).
+  - Each project/client should have its own **cache file** (`.json`). This allows you to save any changes you've made like adding variables or changing requests.
   - Use **Select Cache** to choose or create a cache file.
   - **Save Cache** to persist requests and variables.
-  - **Clear Cache** to reset the current cache file.
+  - **Clear Cache** to remove all requests and variables from the current cache file.
 
 - 🔄 **Request Management**
   - Add, remove, and edit requests directly in the GUI.
